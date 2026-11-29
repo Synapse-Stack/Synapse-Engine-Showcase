@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-11-29T09:49:53Z",
+  "workflow_run_id": "46248458783",
+  "workflow_name": "Regression Suite - Batch 5 (Tika - Mozilla - PDFBOX)",
+  "conclusion": "success",
+  "branch": "main",
+  "commit_sha": "36630371441898eca6576938a3c82920437a97e8"
+}

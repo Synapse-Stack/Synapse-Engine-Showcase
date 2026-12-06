@@ -299,8 +299,8 @@
     "watermark_tool_url": "https://synapse-core-eta.vercel.app/"
   },
   "batch_5": {
-    "generated_at": "2026-11-29T09:49:53Z",
-    "run_id": "46248458783",
+    "generated_at": "2026-12-06T09:52:18Z",
+    "run_id": "47634345193",
     "workflow_name": "Regression Suite - Batch 5 (Tika - Mozilla - PDFBOX)",
     "conclusion": "success",
     "branch": "main",

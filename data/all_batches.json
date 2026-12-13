@@ -1,7 +1,7 @@
 {
   "batch_1": {
-    "generated_at": "2026-12-06T10:05:44Z",
-    "run_id": "47636400887",
+    "generated_at": "2026-12-13T15:45:56Z",
+    "run_id": "49129497769",
     "workflow_name": "Regression Suite - Batch 1 (Exotic & Fast Layouts)",
     "conclusion": "success",
     "branch": "main",

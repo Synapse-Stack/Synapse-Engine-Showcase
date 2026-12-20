@@ -113,8 +113,8 @@
     "watermark_tool_url": "https://synapse-core-eta.vercel.app/"
   },
   "batch_2": {
-    "generated_at": "2026-12-13T15:15:13Z",
-    "run_id": "49126253809",
+    "generated_at": "2026-12-20T07:23:54Z",
+    "run_id": "50595899341",
     "workflow_name": "Regression Suite - Batch 2 (Vector & Signed Productions)",
     "conclusion": "success",
     "branch": "main",

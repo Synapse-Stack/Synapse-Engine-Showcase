@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:53:38Z",
-  "run_id": "49129214169",
+  "generated_at": "2026-12-20T07:57:24Z",
+  "run_id": "50597857276",
   "workflow_name": "Regression Suite - Batch 4 (Extreme Capacity Monoliths)",
   "conclusion": "failure",
   "branch": "main",

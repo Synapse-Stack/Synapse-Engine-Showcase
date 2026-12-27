@@ -163,8 +163,8 @@
     "watermark_tool_url": "https://synapse-core-eta.vercel.app/"
   },
   "batch_3": {
-    "generated_at": "2026-12-20T07:55:59Z",
-    "run_id": "50597870125",
+    "generated_at": "2026-12-27T08:41:24Z",
+    "run_id": "52081095251",
     "workflow_name": "Regression Suite - Batch 3 (Medium Heavyweights)",
     "conclusion": "success",
     "branch": "main",
